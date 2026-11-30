@@ -23,7 +23,7 @@ configs:
 # Viral Agent: AI agent momentum
 
 Weekly leaderboards of AI agents and agent tools ranked by momentum, from [Viral Agent](https://viralagent.si). Updated every Monday.
-Last updated 2026-11-23. 2178 agents, 8 frozen weeks.
+Last updated 2026-11-30. 2368 agents, 9 frozen weeks.
 
 ## Files
 
