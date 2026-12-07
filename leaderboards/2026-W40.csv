@@ -30,12 +30,12 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W40,main,29,,live-panel-skill,live-panel-skill,22.316,499,22.316,0,0,0,1,,v1,true
 2026-W40,main,30,,paperclip,paperclip,21.836,6582,21.836,0,0,0,1,,v1,true
 2026-W40,main,31,,ponytail,ponytail,21.813,8327,21.762,0,0,0.051,1,,v1,true
-2026-W40,main,32,,open-seo-mcp-skills,open-seo-mcp-skills,20.973,1326,24.674,0,0,0,0.85,solo-contributor-spike,v1,true
+2026-W40,main,32,,open-seo-mcp-skills,open-seo-mcp-claude-skills,20.973,1326,24.674,0,0,0,0.85,solo-contributor-spike,v1,true
 2026-W40,main,33,,agent-memory,agent-memory,20.673,893,20.673,0,0,0,1,,v1,true
 2026-W40,main,34,,monocode,monocode,19.396,896,19.396,0,0,0,1,,v1,true
 2026-W40,main,35,,beeftv,BeefTV,19.376,538,19.376,0,0,0,1,,v1,true
 2026-W40,main,36,,orca,Orca,18.976,5360,18.976,0,0,0,1,,v1,true
-2026-W40,main,37,,lemo-opuscar,lemo-opuscar,18.949,571,18.949,0,0,0,1,,v1,true
+2026-W40,main,37,,lemo-opuscar,Lemo-Opuscar,18.949,571,18.949,0,0,0,1,,v1,true
 2026-W40,main,38,,ovis,Ovis,18.901,431,18.901,0,0,0,1,,v1,true
 2026-W40,main,39,,herdr-gpui,Sheprd,18.834,512,18.834,0,0,0,1,,v1,true
 2026-W40,main,40,,octop,Octop,18.708,1419,18.708,0,0,0,1,,v1,true

@@ -28,10 +28,10 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W48,main,27,,linger,linger,21.388,1446,21.388,0,0,0,1,,v1,false
 2026-W48,main,28,,mouse-mcp,mouse-mcp,20.888,716,22.954,2,0,0,0.7,high-star-fork-ratio,v1,false
 2026-W48,main,29,15,rea-video,rea-video,20.464,2441,21.443,-0.304,0,0,1,,v1,false
-2026-W48,main,30,21,lemo-opuscar,lemo-opuscar,20.343,2949,20.551,-0.067,0,0,1,,v1,false
+2026-W48,main,30,21,lemo-opuscar,Lemo-Opuscar,20.343,2949,20.551,-0.067,0,0,1,,v1,false
 2026-W48,main,31,,awesome-gamedev-agent-skills,awesome-gamedev-agent-skills,19.688,1933,18.445,0.449,0,0,1,,v1,false
 2026-W48,main,32,25,opensre,OpenSRE,19.369,2260,18.393,0.354,0,0,1,,v1,false
-2026-W48,main,33,,stickman-video-director,Stickman Video Director,18.42,1655,18.42,0,0,0,1,,v1,false
+2026-W48,main,33,,stickman-video-director,stickman-video-director,18.42,1655,18.42,0,0,0,1,,v1,false
 2026-W48,main,34,,agentverse-os,AgentVerse-OS,17.627,462,13.559,2,0,0,1,,v1,false
 2026-W48,main,35,20,last30days-skill,last30days-skill,17.259,4782,17.628,-0.139,0,0,1,,v1,false
 2026-W48,main,36,,inference-optimisation-skill,inference-optimisation-skill,16.283,963,19.157,0,0,0,0.85,solo-contributor-spike,v1,false
@@ -42,7 +42,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W48,main,41,,magnitude,Magnitude,14.822,1103,11.833,1.684,0,0,1,,v1,false
 2026-W48,main,42,5,html-anything,OpenMotion,14.575,2174,17.147,-1,0,0,1,,v1,false
 2026-W48,main,43,7,openmotion,OpenMotion,14.575,2174,17.147,-1,0,0,1,,v1,false
-2026-W48,main,44,,unslopovich,unslopovich,14.375,363,12.608,0.935,0,0,1,,v1,false
+2026-W48,main,44,,unslopovich,unslop-anything,14.375,363,12.608,0.935,0,0,1,,v1,false
 2026-W48,main,45,19,yogurt,yogurt,14.3,912,15.383,-0.469,0,0,1,,v1,false
 2026-W48,main,46,,open-artifact,Open Artifact,14.151,425,14.151,0,0,0,1,,v1,false
 2026-W48,main,47,,treg,treg,13.846,1177,12.231,0.88,0,0,1,,v1,false
@@ -53,14 +53,14 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W48,main,52,,folkbench,Folkbench,13.134,1294,20.618,2,0,0,0.49,high-star-fork-ratio|new-owner-account,v1,false
 2026-W48,main,53,,solidworks-automation-skill,solidworks-automation-skill,13.099,560,10.592,1.578,0,0,1,,v1,false
 2026-W48,main,54,,gravitas,Gravitas,13.085,321,10.066,2,0,0,1,,v1,false
-2026-W48,main,55,,gortex,Gortex,13.066,512,10.051,2,0,0,1,,v1,false
+2026-W48,main,55,,gortex,gortex,13.066,512,10.051,2,0,0,1,,v1,false
 2026-W48,main,56,,weworker,WeWorker,12.87,274,9.9,2,0,0,1,,v1,false
 2026-W48,main,57,36,rea,rea,12.755,9297,13.485,-0.361,0,0,1,,v1,false
 2026-W48,main,58,,unslop-anything,unslop-anything,12.608,363,12.608,0,0,0,1,,v1,false
 2026-W48,main,59,,paseo,Paseo,12.339,1619,10.188,1.407,0,0,1,,v1,false
 2026-W48,main,60,39,agent-skills-janestreet,agent_skills,12.173,1380,12.853,-0.353,0,0,1,,v1,false
 2026-W48,main,61,26,openmausbot,OpenMausBot,12.164,2195,13.23,-0.537,0,0,1,,v1,false
-2026-W48,main,62,,bla,bla,11.804,865,10.375,0.508,0,0.593,1,,v1,false
+2026-W48,main,62,,bla,BLA,11.804,865,10.375,0.508,0,0.593,1,,v1,false
 2026-W48,main,63,,papermorph,Papermorph,11.603,498,10.035,1.042,0,0,1,,v1,false
 2026-W48,main,64,50,elephant-goldfish-model,elephant-goldfish-model,11.56,1826,12.094,-0.294,0,0,1,,v1,false
 2026-W48,main,65,,cyber-xiaoya-live,cyber-xiaoya-live,11.51,576,14.184,1.061,0,0,0.7,new-owner-account,v1,false
@@ -79,12 +79,12 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W48,main,78,,open-vetta,Open Vetta,10.21,222,7.854,2,0,0,1,,v1,false
 2026-W48,main,79,88,poki,poki,10.052,482,9.895,0.106,0,0,1,,v1,false
 2026-W48,main,80,,anidoodle,anidoodle,10.03,437,8.805,0.927,0,0,1,,v1,false
-2026-W48,main,81,,solana-mcp-vybe,Solana MCP by Vybe,10.002,443,7.694,2,0,0,1,,v1,false
+2026-W48,main,81,,solana-mcp-vybe,solana-mcp-vybe,10.002,443,7.694,2,0,0,1,,v1,false
 2026-W48,main,82,10,blender-skills-el4cteo,blender-skills,9.995,669,11.759,-1,0,0,1,,v1,false
 2026-W48,main,83,57,superpowers,Superpowers,9.897,5754,10.092,-0.129,0,0,1,,v1,false
-2026-W48,main,84,,agents-can-communicate,Agents Can Communicate,9.887,65,2.561,1.848,0,5.18,1,,v1,false
+2026-W48,main,84,,agents-can-communicate,agents-can-communicate,9.887,65,2.561,1.848,0,5.18,1,,v1,false
 2026-W48,main,85,67,humanizer,humanizer,9.792,2687,9.942,-0.101,0,0,1,,v1,false
-2026-W48,main,86,,chat-on-steroids,Chat On Steroids,9.774,568,7.519,2,0,0,1,,v1,false
+2026-W48,main,86,,chat-on-steroids,chat-on-steroids,9.774,568,7.519,2,0,0,1,,v1,false
 2026-W48,main,87,61,blender-skills,blender-skills,9.737,733,10.16,-0.278,0,0,1,,v1,false
 2026-W48,main,88,,pi,Pi,9.693,1388,3.942,0.238,5.416,0,1,,v1,false
 2026-W48,main,89,58,video-shotcraft,video-shotcraft,9.602,1515,10.056,-0.301,0,0,1,,v1,false
@@ -92,16 +92,16 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W48,main,91,97,pixelfx,pixelfx,9.523,1286,13.317,0.143,0,0,0.7,new-owner-account,v1,false
 2026-W48,main,92,63,day-trader-skill,day-trader-skill,9.485,974,9.868,-0.258,0,0,1,,v1,false
 2026-W48,main,93,,convex-backend-skill,convex-backend-skill,9.328,0,0,0,9.328,0,1,,v1,false
-2026-W48,main,94,,agent-hud-open,Agent HUD,9.193,298,8.48,0.561,0,0,1,,v1,false
+2026-W48,main,94,,agent-hud-open,agent-hud-open,9.193,298,8.48,0.561,0,0,1,,v1,false
 2026-W48,main,95,,archify,archify,9.149,2698,8.556,0.462,0,0,1,,v1,false
 2026-W48,main,96,89,pstack,pstack,9.137,652,8.904,0.174,0,0,1,,v1,false
-2026-W48,main,97,72,claude-seo,claude-seo,9.073,1676,9.331,-0.184,0,0,1,,v1,false
+2026-W48,main,97,72,claude-seo,Claude SEO,9.073,1676,9.331,-0.184,0,0,1,,v1,false
 2026-W48,main,98,44,dsh-windows-mcp,dsh-windows-mcp,8.905,702,13.321,-0.3,0,0,0.7,high-star-fork-ratio,v1,false
 2026-W48,main,99,,kubai-icons,kubai-icons,8.748,346,8.449,0.236,0,0,1,,v1,false
 2026-W48,main,100,,obsidian-skills,obsidian-skills,8.74,1684,7.246,1.375,0,0,1,,v1,false
 2026-W48,builder,1,9,agnes-harness,Agnes use,23.118,1040,19.109,1.398,0,0,1,,v1,false
 2026-W48,builder,2,4,cli-anything,CLI-Anything,22.396,5402,21.412,0.306,0,0,1,,v1,false
-2026-W48,builder,3,,agentmesh,agentmesh,19.297,614,14.844,2,0,0,1,,v1,false
+2026-W48,builder,3,,agentmesh,Agent Mesh,19.297,614,14.844,2,0,0,1,,v1,false
 2026-W48,builder,4,7,hyperframes,hyperframes,15.484,4435,14.858,0.281,0,0,1,,v1,false
 2026-W48,builder,5,21,flashwright,Flashwright,14.692,290,11.79,1.641,0,0,1,,v1,false
 2026-W48,builder,6,6,firecrawl,Firecrawl,13.357,5931,13.007,0.179,0,0,1,,v1,false

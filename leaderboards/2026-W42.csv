@@ -6,7 +6,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W42,main,5,42,xerj,xerj,100.528,4865,77.329,2,0,0,1,,v1,true
 2026-W42,main,6,,cleanyourtv,cleanyourtv,91.009,2609,116.678,2,0,0,0.6,one-day-spike,v1,true
 2026-W42,main,7,75,concat,Concat,76.265,4289,58.665,2,0,0,1,,v1,true
-2026-W42,main,8,,harvey,Harvey,75.387,1424,57.99,2,0,0,1,,v1,true
+2026-W42,main,8,,harvey,Sellbird,75.387,1424,57.99,2,0,0,1,,v1,true
 2026-W42,main,9,,artex,ARTEX,72.617,1259,55.859,2,0,0,1,,v1,true
 2026-W42,main,10,6,magpie,magpie,70.159,6612,65.62,0.461,0,0,1,,v1,true
 2026-W42,main,11,,new-term-radar,new-term-radar,64.126,1103,49.328,2,0,0,1,,v1,true
@@ -27,7 +27,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W42,main,26,,openfilm,openfilm,31.101,884,34.177,2,0,0,0.7,new-owner-account,v1,true
 2026-W42,main,27,14,diagram-design,diagram-design,30.395,7024,31.014,-0.133,0,0,1,,v1,true
 2026-W42,main,28,7,replica-skill,replica-skill,29.507,1474,29.81,-0.068,0,0,1,,v1,true
-2026-W42,main,29,29,lemo-opuscar,lemo-opuscar,29.445,1345,27.358,0.509,0,0,1,,v1,true
+2026-W42,main,29,29,lemo-opuscar,Lemo-Opuscar,29.445,1345,27.358,0.509,0,0,1,,v1,true
 2026-W42,main,30,,blender-plugin,blender-plugin,28.729,502,22.099,2,0,0,1,,v1,true
 2026-W42,main,31,,imozuru,imozuru,28.371,488,21.824,2,0,0,1,,v1,true
 2026-W42,main,32,,orbital,Orbital,28.068,616,21.591,2,0,0,1,,v1,true
@@ -62,7 +62,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W42,main,61,,baize,Baize,18.048,366,13.883,2,0,0,1,,v1,true
 2026-W42,main,62,,mcd-wrapped,mcd-wrapped,17.765,308,13.665,2,0,0,1,,v1,true
 2026-W42,main,63,,free-claude-code,free-claude-code,17.712,3638,15.064,1.172,0,0,1,,v1,true
-2026-W42,main,64,62,open-seo-mcp-skills,open-seo-mcp-skills,17.215,1220,16.772,0.176,0,0,1,,v1,true
+2026-W42,main,64,62,open-seo-mcp-skills,open-seo-mcp-claude-skills,17.215,1220,16.772,0.176,0,0,1,,v1,true
 2026-W42,main,65,,youtube-skills,youtube-skills,16.861,300,12.97,2,0,0,1,,v1,true
 2026-W42,main,66,,carrel,Carrel,16.858,294,12.968,2,0,0,1,,v1,true
 2026-W42,main,67,79,seecode,SeeCode,16.515,410,14.981,0.683,0,0,1,,v1,true

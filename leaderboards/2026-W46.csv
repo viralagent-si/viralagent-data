@@ -12,12 +12,12 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W46,main,11,24,learnharness,learnharness,34.1,2767,32.185,0.397,0,0,1,,v1,false
 2026-W46,main,12,6,elephant-goldfish-model,elephant-goldfish-model,31.562,4316,33.874,-0.455,0,0,1,,v1,false
 2026-W46,main,13,4,openmausbot,OpenMausBot,30.183,4769,34.097,-0.765,0,0,1,,v1,false
-2026-W46,main,14,7,bla,bla,28.53,1838,27.363,-0.194,0,2.022,1,,v1,false
+2026-W46,main,14,7,bla,BLA,28.53,1838,27.363,-0.194,0,2.022,1,,v1,false
 2026-W46,main,15,,plannotator,Plannotator,28.392,2230,21.84,2,0,0,1,,v1,false
 2026-W46,main,16,,codex-security,Codex Security,27.718,2320,21.321,2,0,0,1,,v1,false
 2026-W46,main,17,,dsh-windows-mcp,dsh-windows-mcp,27.023,1098,38.604,0,0,0,0.7,high-star-fork-ratio,v1,false
 2026-W46,main,18,1,agent-desktop,agent-desktop,26.596,4474,31.289,-1,0,0,1,,v1,false
-2026-W46,main,19,23,lemo-opuscar,lemo-opuscar,26.497,3151,26.304,0.049,0,0,1,,v1,false
+2026-W46,main,19,23,lemo-opuscar,Lemo-Opuscar,26.497,3151,26.304,0.049,0,0,1,,v1,false
 2026-W46,main,20,,pinky,Pinky,24.862,1032,24.862,0,0,0,1,,v1,false
 2026-W46,main,21,26,magpie,magpie,24.808,4557,24.96,-0.041,0,0,1,,v1,false
 2026-W46,main,22,14,rea,rea,24.622,17707,26.523,-0.478,0,0,1,,v1,false
@@ -53,11 +53,11 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W46,main,52,34,concat,Concat,14.942,1985,15.456,-0.222,0,0,1,,v1,false
 2026-W46,main,53,45,floorplan,Floorplan,14.727,1296,21.063,-0.008,0,0,0.7,new-owner-account,v1,false
 2026-W46,main,54,,claude-bughunter,Claude-BugHunter,14.46,1436,18.539,2,0,0,0.6,one-day-spike,v1,false
-2026-W46,main,55,,claude-seo,claude-seo,14.367,2291,13.676,0.337,0,0,1,,v1,false
+2026-W46,main,55,,claude-seo,Claude SEO,14.367,2291,13.676,0.337,0,0,1,,v1,false
 2026-W46,main,56,,kubai-icons,kubai-icons,14.298,440,14.298,0,0,0,1,,v1,false
 2026-W46,main,57,,free-claude-code,free-claude-code,14.064,3214,12.327,0.939,0,0,1,,v1,false
 2026-W46,main,58,,mobius,mobius,14.043,371,14.043,0,0,0,1,,v1,false
-2026-W46,main,59,,open-seo-mcp-skills,open-seo-mcp-skills,13.958,1097,11.256,1.6,0,0,1,,v1,false
+2026-W46,main,59,,open-seo-mcp-skills,open-seo-mcp-claude-skills,13.958,1097,11.256,1.6,0,0,1,,v1,false
 2026-W46,main,60,,orcareplay,OrcaReplay,13.91,364,11.847,1.161,0,0,1,,v1,false
 2026-W46,main,61,,agent-skills,agent-skills,13.257,3811,11.248,1.191,0,0,1,,v1,false
 2026-W46,main,62,33,cleanyourtv,cleanyourtv,13.137,3424,14.533,-0.64,0,0,1,,v1,false
@@ -93,7 +93,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W46,main,92,55,android-ad-cleaner,android-ad-cleaner,10.321,980,11.165,-0.504,0,0,1,,v1,false
 2026-W46,main,93,92,tstack,tstack,10.292,645,10.467,-0.112,0,0,1,,v1,false
 2026-W46,main,94,,agent-of-empires,Agent of Empires,10.202,647,9.737,0.318,0,0,1,,v1,false
-2026-W46,main,95,61,harvey,Harvey,10.002,777,10.527,-0.333,0,0,1,,v1,false
+2026-W46,main,95,61,harvey,Sellbird,10.002,777,10.527,-0.333,0,0,1,,v1,false
 2026-W46,main,96,,awwwards-mcp,Awwwards-mcp,9.886,263,8.215,0.795,0,0.618,1,,v1,false
 2026-W46,main,97,,modern-web-guidance,modern-web-guidance,9.58,0,0,0,9.58,0,1,,v1,false
 2026-W46,main,98,27,teardown-elvarofficial,teardown,9.52,886,15.611,-0.859,0,0,0.7,new-owner-account,v1,false

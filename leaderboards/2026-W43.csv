@@ -5,7 +5,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W43,main,4,73,security-audit-skill,security-audit-skill,118.58,16223,91.215,2,0,0,1,,v1,true
 2026-W43,main,5,,learnharness,learnharness,104.109,1805,80.084,2,0,0,1,,v1,true
 2026-W43,main,6,1,rea,rea,89.972,60450,105.85,-1,0,0,1,,v1,true
-2026-W43,main,7,29,lemo-opuscar,lemo-opuscar,88.814,4353,70.971,1.676,0,0,1,,v1,true
+2026-W43,main,7,29,lemo-opuscar,Lemo-Opuscar,88.814,4353,70.971,1.676,0,0,1,,v1,true
 2026-W43,main,8,,day-trader-skill,day-trader-skill,86.974,1760,78.71,2,0,0,0.85,solo-contributor-spike,v1,true
 2026-W43,main,9,5,xerj,xerj,83.404,7220,76.865,0.567,0,0,1,,v1,true
 2026-W43,main,10,21,andee,andee,76.413,2064,61.05,1.678,0,0,1,,v1,true
@@ -61,7 +61,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W43,main,60,85,artemis,ARTEMIS,22,2246,19.619,0.809,0,0,1,,v1,true
 2026-W43,main,61,,vvv,vvv,21.976,378,16.905,2,0,0,1,,v1,true
 2026-W43,main,62,7,concat,Concat,21.926,2447,24.93,-0.803,0,0,1,,v1,true
-2026-W43,main,63,8,harvey,Harvey,21.739,1047,23.255,-0.435,0,0,1,,v1,true
+2026-W43,main,63,8,harvey,Sellbird,21.739,1047,23.255,-0.435,0,0,1,,v1,true
 2026-W43,main,64,,mcd-cn-assistant,mcd-cn-assistant,21.578,373,16.598,2,0,0,1,,v1,true
 2026-W43,main,65,,mcp-gamehacking,mcp-reverse,21.136,365,16.258,2,0,0,1,,v1,true
 2026-W43,main,66,,ds-harness-remote,Ds-use-remote,21.119,480,16.246,2,0,0,1,,v1,true
@@ -72,7 +72,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W43,main,71,34,founder-skill,founder-skill,20.423,774,19.932,0.164,0,0,1,,v1,true
 2026-W43,main,72,,axuse,axuse,19.941,490,21.913,2,0,0,0.7,new-owner-account,v1,true
 2026-W43,main,73,,nanomuse,nanoMuse,19.726,1110,24.889,0.882,0,0,0.7,new-owner-account,v1,true
-2026-W43,main,74,,claude-seo,claude-seo,19.691,2125,15.147,2,0,0,1,,v1,true
+2026-W43,main,74,,claude-seo,Claude SEO,19.691,2125,15.147,2,0,0,1,,v1,true
 2026-W43,main,75,46,skills-juliobsz,skills,19.535,551,18.346,0.432,0,0,1,,v1,true
 2026-W43,main,76,,blender-skills,blender-skills,18.94,426,14.569,2,0,0,1,,v1,true
 2026-W43,main,77,,ego-lite,ego-lite,18.512,1951,14.49,1.85,0,0,1,,v1,true
@@ -87,7 +87,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W43,main,86,,skill-recorder,Skill Recorder,16.505,874,12.696,2,0,0,1,,v1,true
 2026-W43,main,87,84,mcd-coupon-strategist,mcd-coupon-strategist,16.154,478,15.056,0.487,0,0,1,,v1,true
 2026-W43,main,88,,openbot-nightly-labs,OpenBot,16.11,411,12.392,2,0,0,1,,v1,true
-2026-W43,main,89,64,open-seo-mcp-skills,open-seo-mcp-skills,15.873,1270,15.739,0.057,0,0,1,,v1,true
+2026-W43,main,89,64,open-seo-mcp-skills,open-seo-mcp-claude-skills,15.873,1270,15.739,0.057,0,0,1,,v1,true
 2026-W43,main,90,,dsh-tui,dsh-TUI,15.749,1015,13.936,0.868,0,0,1,,v1,true
 2026-W43,main,91,76,claude-share,claude-share,15.663,401,14.479,0.545,0,0,1,,v1,true
 2026-W43,main,92,,motion2code,motion2code,15.639,269,12.03,2,0,0,1,,v1,true

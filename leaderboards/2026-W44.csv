@@ -6,7 +6,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W44,main,5,46,thinkrail,ThinkRail,128.702,5015,99.002,2,0,0,1,,v1,false
 2026-W44,main,6,88,openbot-nightly-labs,OpenBot,120.062,3590,92.355,2,0,0,1,,v1,false
 2026-W44,main,7,,tstack,tstack,112.55,2497,101.855,2,0,0,0.85,solo-contributor-spike,v1,false
-2026-W44,main,8,,bla,bla,110.474,1904,84.98,2,0,0,1,,v1,false
+2026-W44,main,8,,bla,BLA,110.474,1904,84.98,2,0,0,1,,v1,false
 2026-W44,main,9,,openduet,OpenDuet,105.985,1823,81.527,2,0,0,1,,v1,false
 2026-W44,main,10,,openmausbot,OpenMausBot,88.754,5334,68.272,2,0,0,1,,v1,false
 2026-W44,main,11,,digital-human-koubo,digital-human-koubo,85.866,1603,66.05,2,0,0,1,,v1,false
@@ -31,8 +31,8 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W44,main,30,,hob,hob,35.816,435,19.454,2,8.097,0,1,,v1,false
 2026-W44,main,31,,agent-purge,agent-purge,35.147,819,31.807,2,0,0,0.85,solo-contributor-spike,v1,false
 2026-W44,main,32,,claude-code-game-studios,Claude-Code-Game-Studios,34.988,5306,31.664,2,0,0,0.85,solo-contributor-spike,v1,false
-2026-W44,main,33,74,claude-seo,claude-seo,34.888,4447,30.115,1.057,0,0,1,,v1,false
-2026-W44,main,34,7,lemo-opuscar,lemo-opuscar,33.046,3190,35.412,-0.445,0,0,1,,v1,false
+2026-W44,main,33,74,claude-seo,Claude SEO,34.888,4447,30.115,1.057,0,0,1,,v1,false
+2026-W44,main,34,7,lemo-opuscar,Lemo-Opuscar,33.046,3190,35.412,-0.445,0,0,1,,v1,false
 2026-W44,main,35,,story-studio,Story Studio,32.665,661,29.561,2,0,0,0.85,solo-contributor-spike,v1,false
 2026-W44,main,36,,design-agent,design-agent,31.385,542,24.143,2,0,0,1,,v1,false
 2026-W44,main,37,,ai-startup-skills,ai-startup-skills,30.759,681,25.205,1.469,0,0,1,,v1,false
@@ -42,7 +42,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W44,main,41,76,blender-skills,blender-skills,28.331,881,24.615,1.006,0,0,1,,v1,false
 2026-W44,main,42,,chaojifeng-video-design,chaojifeng-video-design,28.29,490,21.762,2,0,0,1,,v1,false
 2026-W44,main,43,,claude-guardian,Claude-Guardian,27.949,925,26.515,0.36,0,0,1,,v1,false
-2026-W44,main,44,63,harvey,Harvey,26.554,1389,25.052,0.399,0,0,1,,v1,false
+2026-W44,main,44,63,harvey,Sellbird,26.554,1389,25.052,0.399,0,0,1,,v1,false
 2026-W44,main,45,52,ffmpeg-skill,ffmpeg-skill,26.443,1416,24.266,0.598,0,0,1,,v1,false
 2026-W44,main,46,,nasiko,Nasiko,26.06,2001,20.046,2,0,0,1,,v1,false
 2026-W44,main,47,,codync,Codync,25.364,787,21.216,1.303,0,0,1,,v1,false
@@ -73,7 +73,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W44,main,72,,logo-design-skill,logo-design-skill,17.242,1167,16.341,0.367,0,0,1,,v1,false
 2026-W44,main,73,28,noria,Noria,16.568,1483,24.758,-0.293,0,0,0.7,high-star-fork-ratio,v1,false
 2026-W44,main,74,22,qq-bridge,qq-bridge,16.104,942,17.178,-0.417,0,0,1,,v1,false
-2026-W44,main,75,89,open-seo-mcp-skills,open-seo-mcp-skills,15.823,1373,15.565,0.11,0,0,1,,v1,false
+2026-W44,main,75,89,open-seo-mcp-skills,open-seo-mcp-claude-skills,15.823,1373,15.565,0.11,0,0,1,,v1,false
 2026-W44,main,76,,devbox,devbox,15.697,270,12.075,2,0,0,1,,v1,false
 2026-W44,main,77,48,ponytail,ponytail,15.166,6159,14.648,-0.604,0,2.028,1,,v1,false
 2026-W44,main,78,,huashu-design,huashu-design,14.976,2124,12.967,1.033,0,0,1,,v1,false
@@ -112,7 +112,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W44,builder,11,16,moli,moli,9.606,1398,9.594,0.008,0,0,1,,v1,false
 2026-W44,builder,12,24,scrapling,Scrapling,9.02,2309,7.687,0.835,0,0.328,1,,v1,false
 2026-W44,builder,13,,chaosintelligence,ChaosIntelligence,7.989,162,6.84,1.121,0,0,1,,v1,false
-2026-W44,builder,14,,traceroot,TraceRoot,7.872,284,7.333,0.49,0,0,1,,v1,false
+2026-W44,builder,14,,traceroot,traceroot,7.872,284,7.333,0.49,0,0,1,,v1,false
 2026-W44,builder,15,,memvid,memvid,7.436,748,5.72,2,0,0,1,,v1,false
 2026-W44,builder,16,20,agentscope,AgentScope,6.783,1121,6.029,0.834,0,0,1,,v1,false
 2026-W44,builder,17,,manimgx,manimgx,6.235,317,6.179,0.06,0,0,1,,v1,false

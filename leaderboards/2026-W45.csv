@@ -5,7 +5,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W45,main,4,10,openmausbot,OpenMausBot,82.851,8124,75.962,0.605,0,0,1,,v1,false
 2026-W45,main,5,,skills-scenario-labs,skills,61.134,2092,47.026,2,0,0,1,,v1,false
 2026-W45,main,6,1,elephant-goldfish-model,elephant-goldfish-model,53.607,5926,58.368,-0.544,0,0,1,,v1,false
-2026-W45,main,7,8,bla,bla,49.99,2106,42.935,0.144,0,6,1,,v1,false
+2026-W45,main,7,8,bla,BLA,49.99,2106,42.935,0.144,0,6,1,,v1,false
 2026-W45,main,8,29,security-audit-skill,security-audit-skill,45.229,10564,44.14,0.164,0,0,1,,v1,false
 2026-W45,main,9,,anymodelbot,AnyModelBot,44.586,1732,44.586,0,0,0,1,,v1,false
 2026-W45,main,10,,mika,Mika,43.594,3143,43.594,0,0,0,1,,v1,false
@@ -21,7 +21,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W45,main,20,,kensaku,kensaku,29.794,945,29.794,0,0,0,1,,v1,false
 2026-W45,main,21,50,switch,switch,29.758,1558,27.555,0.533,0,0,1,,v1,false
 2026-W45,main,22,,bang-motion,Bang Motion,29.311,896,23.306,1.718,0,0,1,,v1,false
-2026-W45,main,23,34,lemo-opuscar,lemo-opuscar,28.353,3045,28.639,-0.067,0,0,1,,v1,false
+2026-W45,main,23,34,lemo-opuscar,Lemo-Opuscar,28.353,3045,28.639,-0.067,0,0,1,,v1,false
 2026-W45,main,24,16,learnharness,learnharness,26.629,2096,28.804,-0.504,0,0,1,,v1,false
 2026-W45,main,25,,api-anything,api-anything,25.83,900,17.879,0.845,0,5.045,1,,v1,false
 2026-W45,main,26,26,magpie,magpie,25.827,4688,27.699,-0.451,0,0,1,,v1,false
@@ -59,7 +59,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W45,main,58,38,claude-mem,claude-mem,14.54,5050,15.187,-0.457,0,0.422,1,,v1,false
 2026-W45,main,59,,dossier,dossier,14.513,964,14.513,0,0,0,1,,v1,false
 2026-W45,main,60,,moneyprinterturbo,MoneyPrinterTurbo,13.722,4011,10.806,0.898,0,1.287,1,,v1,false
-2026-W45,main,61,44,harvey,Harvey,13.671,985,14.744,-0.485,0,0,1,,v1,false
+2026-W45,main,61,44,harvey,Sellbird,13.671,985,14.744,-0.485,0,0,1,,v1,false
 2026-W45,main,62,,earshot,earshot,13.636,823,13.042,0.304,0,0,1,,v1,false
 2026-W45,main,63,,gongwen-skills,dyz-gongwen-skills,13.511,360,13.511,0,0,0,1,,v1,false
 2026-W45,main,64,,claude-code,Claude Code,13.421,833,2.118,-0.098,11.503,0,1,,v1,false
@@ -140,7 +140,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W45,builder,39,39,headroom,headroom,1.953,586,2.083,-0.417,0,0,1,,v1,false
 2026-W45,builder,40,41,browser-use,browser-use,1.907,584,1.684,-0.227,0,0.291,1,,v1,false
 2026-W45,builder,41,,smolvm,smolvm,1.883,143,1.662,0.885,0,0,1,,v1,false
-2026-W45,builder,42,14,traceroot,TraceRoot,1.67,83,1.965,-1,0,0,1,,v1,false
+2026-W45,builder,42,14,traceroot,traceroot,1.67,83,1.965,-1,0,0,1,,v1,false
 2026-W45,builder,43,,pageindex,PageIndex,1.665,316,1.571,0.397,0,0,1,,v1,false
 2026-W45,builder,44,43,langgraph,LangGraph,1.646,362,1.71,-0.249,0,0,1,,v1,false
 2026-W45,builder,45,,litellm,litellm,1.637,411,1.637,0,0,0,1,,v1,false

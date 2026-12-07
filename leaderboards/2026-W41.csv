@@ -27,7 +27,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W41,main,26,59,security-audit-skill,security-audit-skill,29.217,4008,25.475,0.979,0,0,1,,v1,true
 2026-W41,main,27,,mailcheap,mailcheap,27.348,784,35.062,2,0,0,0.6,one-day-spike,v1,true
 2026-W41,main,28,,yovoice,yovoice,27.184,610,20.911,2,0,0,1,,v1,true
-2026-W41,main,29,37,lemo-opuscar,lemo-opuscar,26.923,938,24.39,0.692,0,0,1,,v1,true
+2026-W41,main,29,37,lemo-opuscar,Lemo-Opuscar,26.923,938,24.39,0.692,0,0,1,,v1,true
 2026-W41,main,30,25,oil-ui,oil-ui,25.455,758,23.664,0.504,0,0,1,,v1,true
 2026-W41,main,31,40,octop,Octop,25.177,1989,23.486,0.48,0,0,1,,v1,true
 2026-W41,main,32,,herald-os,Herald-OS,24.825,427,19.096,2,0,0,1,,v1,true
@@ -60,7 +60,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W41,main,59,31,ponytail,ponytail,16.225,6472,16.453,-0.362,0,0.705,1,,v1,true
 2026-W41,main,60,7,logo-design-skill,logo-design-skill,16.175,903,18.545,-0.852,0,0,1,,v1,true
 2026-W41,main,61,,pi-bolt,Pi-Bolt,16.14,279,12.415,2,0,0,1,,v1,true
-2026-W41,main,62,32,open-seo-mcp-skills,open-seo-mcp-skills,15.859,1077,16.591,-0.294,0,0,1,,v1,true
+2026-W41,main,62,32,open-seo-mcp-skills,open-seo-mcp-claude-skills,15.859,1077,16.591,-0.294,0,0,1,,v1,true
 2026-W41,main,63,,pi-pocket,Pi Pocket,15.774,295,12.4,1.814,0,0,1,,v1,true
 2026-W41,main,64,,luobo-ppt,luobo-ppt,15.755,271,12.119,2,0,0,1,,v1,true
 2026-W41,main,65,,ppt-master,PPT Master,15.524,3008,12.496,1.615,0,0,1,,v1,true

@@ -19,7 +19,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W47,main,18,,aoci-code,AOCI-CODE,27.069,1026,20.822,2,0,0,1,,v1,false
 2026-W47,main,19,,yogurt,yogurt,26.858,1272,26.858,0,0,0,1,,v1,false
 2026-W47,main,20,,last30days-skill,last30days-skill,26.211,5270,20.162,2,0,0,1,,v1,false
-2026-W47,main,21,19,lemo-opuscar,lemo-opuscar,23.269,3091,23.365,-0.028,0,0,1,,v1,false
+2026-W47,main,21,19,lemo-opuscar,Lemo-Opuscar,23.269,3091,23.365,-0.028,0,0,1,,v1,false
 2026-W47,main,22,40,orca,Orca,22.09,7589,21.32,0.241,0,0,1,,v1,false
 2026-W47,main,23,15,plannotator,Plannotator,21.778,2410,21.422,0.111,0,0,1,,v1,false
 2026-W47,main,24,48,openbot-nightly-labs,OpenBot,21.324,1878,20.302,0.336,0,0,1,,v1,false
@@ -29,7 +29,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W47,main,28,,artex-global,ARTEX Global Edition,18.36,1049,16.485,0.758,0,0,1,,v1,false
 2026-W47,main,29,,agenticos,AgenticOS,18.345,415,14.319,1.874,0,0,1,,v1,false
 2026-W47,main,30,32,rederive,rederive,18.253,647,17.17,0.421,0,0,1,,v1,false
-2026-W47,main,31,95,harvey,Harvey,18.05,1287,16.312,0.71,0,0,1,,v1,false
+2026-W47,main,31,95,harvey,Sellbird,18.05,1287,16.312,0.71,0,0,1,,v1,false
 2026-W47,main,32,88,sellbird,Sellbird,18.05,1287,16.312,0.71,0,0,1,,v1,false
 2026-W47,main,33,44,seo-skills,seo-skills,17.727,708,16.824,0.358,0,0,1,,v1,false
 2026-W47,main,34,,spanish-top-tech-companies,spanish-top-tech-companies,17.623,371,13.556,2,0,0,1,,v1,false
@@ -70,7 +70,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W47,main,69,,seo-audit-skill,SEOmator SEO Audit Tool & Skill,10.832,285,8.332,2,0,0,1,,v1,false
 2026-W47,main,70,,dsh-game-studio,DSH Game Studio,10.769,275,8.423,0.953,0,1,1,,v1,false
 2026-W47,main,71,,wallstreet-explainer,wallstreet-explainer,10.65,297,8.514,1.673,0,0,1,,v1,false
-2026-W47,main,72,55,claude-seo,claude-seo,10.523,1908,10.952,-0.261,0,0,1,,v1,false
+2026-W47,main,72,55,claude-seo,Claude SEO,10.523,1908,10.952,-0.261,0,0,1,,v1,false
 2026-W47,main,73,,tokendoctor-localixai,tokendoctor,10.35,105,4.394,0,5.955,0,1,,v1,false
 2026-W47,main,74,,skills-benjitaylor,skills,10.269,638,10.225,0.029,0,0,1,,v1,false
 2026-W47,main,75,23,anymodelbot,AnyModelBot,10.221,799,11.677,-0.831,0,0,1,,v1,false
