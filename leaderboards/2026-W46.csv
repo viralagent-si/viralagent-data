@@ -138,7 +138,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W46,builder,37,,txtai,txtai,2.006,215,1.837,0.612,0,0,1,,v1,false
 2026-W46,builder,38,,fastmcp,FastMCP,1.964,213,1.254,1.113,0,0.429,1,,v1,false
 2026-W46,builder,39,25,manimgx,manimgx,1.815,114,2.031,-0.708,0,0,1,,v1,false
-2026-W46,builder,40,,layerfs,layerfs,1.729,96,1.694,0.138,0,0,1,,v1,false
+2026-W46,builder,40,,layerfs,LayerFS,1.729,96,1.694,0.138,0,0,1,,v1,false
 2026-W46,builder,41,,akquant,AKQuant,1.679,38,0.686,0,0,0.994,1,,v1,false
 2026-W46,builder,42,,appworld,AppWorld,1.641,5,0.154,0,0,1.486,1,,v1,false
 2026-W46,builder,43,,harness-sdk,Strands Agents,1.633,139,1.42,1,0,0,1,,v1,false

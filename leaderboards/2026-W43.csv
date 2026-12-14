@@ -100,7 +100,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W43,main,99,,sno-station-skills,sno-station-skills,14.683,398,12.886,0.93,0,0,1,,v1,true
 2026-W43,main,100,77,itsaplan,itsaplan,14.34,589,13.573,0.376,0,0,1,,v1,true
 2026-W43,builder,1,1,harness2,harness2,143.834,11706,126.288,0.532,6.923,0,1,,v1,true
-2026-W43,builder,2,10,layerfs,layerfs,55.142,1307,36.603,1.718,7.242,0,1,,v1,true
+2026-W43,builder,2,10,layerfs,LayerFS,55.142,1307,36.603,1.718,7.242,0,1,,v1,true
 2026-W43,builder,3,11,autoswarm-shadow-adapter,AutoSwarm-Shadow-Adapter,44.817,2267,54.332,1.189,0,0,0.7,high-star-fork-ratio,v1,true
 2026-W43,builder,4,13,monid,Monid,25.925,1664,23.594,0.659,0,0,1,,v1,true
 2026-W43,builder,5,5,hyperframes,hyperframes,21.021,5524,21.291,-0.085,0,0,1,,v1,true

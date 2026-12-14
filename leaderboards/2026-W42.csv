@@ -108,7 +108,7 @@ week,board,rank,previous_rank,slug,name,score,star_gain,size_scaled_gain,acceler
 2026-W42,builder,7,2,moli,moli,19.229,2941,22.622,-1,0,0,1,,v1,true
 2026-W42,builder,8,26,corsair,Corsair,18.293,1667,14.072,2,0,0,1,,v1,true
 2026-W42,builder,9,8,hypit,hypit,16.783,2373,16.183,0.247,0,0,1,,v1,true
-2026-W42,builder,10,34,layerfs,layerfs,16.513,380,12.702,2,0,0,1,,v1,true
+2026-W42,builder,10,34,layerfs,LayerFS,16.513,380,12.702,2,0,0,1,,v1,true
 2026-W42,builder,11,24,autoswarm-shadow-adapter,AutoSwarm-Shadow-Adapter,16.487,980,35.525,2,0,0,0.357,high-star-fork-ratio|solo-contributor-spike|one-day-spike,v1,true
 2026-W42,builder,12,43,cli-anything,CLI-Anything,16.385,2883,12.604,2,0,0,1,,v1,true
 2026-W42,builder,13,4,monid,Monid,15.003,1045,16.672,-0.667,0,0,1,,v1,true
